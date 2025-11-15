@@ -1,0 +1,193 @@
+/* --- Ana Pencere ve Araç Çubuğu --- */
+QMainWindow {
+    background-color: #1A1A1D; /* Obsidiyen Siyahı */
+}
+
+QToolBar {
+    background-color: #1A1A1D;
+    border: none;
+    padding: 5px;
+}
+
+/* --- Menü Çubuğu --- */
+QMenuBar {
+    background-color: #1A1A1D;
+    color: #E0E0E0;
+}
+QMenuBar::item:selected {
+    background-color: #2C2C34;
+}
+QMenu {
+    background-color: #2C2C34; /* Koyu Menü Arkaplanı */
+    color: #E0E0E0;
+    border: 1px solid #444;
+}
+QMenu::item:selected {
+    background-color: #9B59B6; /* Mor Vurgu */
+    color: #FFFFFF;
+}
+
+/* --- Adres Çubuğu (Yeni Yuvarlak Tasarım) --- */
+QLineEdit {
+    background-color: #2C2C34; /* Koyu Gri Giriş */
+    color: #F0F0F0;
+    border: 1px solid #444;
+    border-radius: 18px; /* Tamamen Yuvarlak Köşeler */
+    padding: 8px 15px; /* Daha havalı padding */
+    font-size: 14px;
+}
+QLineEdit:focus {
+    border: 1px solid #9B59B6; /* Odaklanınca MOR */
+}
+
+/* --- Araç Çubuğu Düğmeleri (İkonlar) --- */
+QToolBar QToolButton {
+    background-color: transparent;
+    border-radius: 5px;
+    padding: 6px;
+    margin: 1px;
+}
+QToolBar QToolButton:hover {
+    background-color: #2C2C34; /* İkon üzerine gelince */
+}
+QToolBar QToolButton:pressed {
+    background-color: #444;
+}
+
+/* --- Sekmeler (Tabs) --- */
+QTabWidget::pane {
+    /* Sekme içeriğinin arkasındaki alan */
+    border-top: 1px solid #444;
+}
+QTabBar {
+    background-color: #1A1A1D;
+    border: none;
+}
+QTabBar::tab {
+    background-color: transparent; /* Pasif Sekme */
+    color: #AAAAAA;
+    padding: 10px 15px;
+    border: none;
+    border-bottom: 3px solid transparent; /* Alttaki vurgu çizgisi için yer */
+    margin-right: 2px;
+}
+QTabBar::tab:hover {
+    background-color: #2C2C34;
+}
+QTabBar::tab:selected {
+    background-color: #1A1A1D; 
+    color: #FFFFFF; /* Aktif Yazı */
+    border-bottom: 3px solid #9B59B6; /* MOR VURGU */
+}
+QTabBar::close-button {
+    border-radius: 5px;
+}
+QTabBar::close-button:hover { 
+    background-color: #444; 
+}
+
+/* --- Kenar Çubuğu (Sidebar) --- */
+QSplitter::handle {
+    background-color: #444; /* Ayırıcı çizgisi */
+    width: 1px; /* Daha ince, daha modern */
+}
+QSplitter::handle:hover {
+    background-color: #9B59B6; /* Mor vurgu */
+}
+QListWidget {
+    background-color: #1A1A1D;
+    color: #E0E0E0;
+    border: none;
+    font-size: 14px;
+    padding: 5px;
+}
+QListWidget::item {
+    padding: 12px;
+    border-radius: 5px;
+}
+QListWidget::item:hover {
+    background-color: #2C2C34;
+}
+QListWidget::item:selected {
+    background-color: #9B59B6; /* MOR VURGU */
+    color: #FFFFFF;
+}
+#SidebarWebView {
+    border-top: 1px solid #444;
+}
+
+/* --- Ana Pencere ve Araç Çubuğu --- */
+QMainWindow {
+    background-color: #1A1A1D; /* Obsidiyen Siyahı */
+}
+QToolBar {
+    background-color: #1A1A1D;
+    border: none;
+    padding: 5px;
+}
+
+/* --- Menü Çubuğu --- */
+QMenuBar { background-color: #1A1A1D; color: #E0E0E0; }
+QMenuBar::item:selected { background-color: #2C2C34; }
+QMenu { background-color: #2C2C34; color: #E0E0E0; border: 1px solid #444; }
+QMenu::item:selected { background-color: #9B59B6; color: #FFFFFF; }
+
+/* --- Adres Çubuğu (Yuvarlak) --- */
+QLineEdit {
+    background-color: #2C2C34; color: #F0F0F0; border: 1px solid #444;
+    border-radius: 18px; padding: 8px 15px; font-size: 14px;
+}
+QLineEdit:focus { border: 1px solid #9B59B6; }
+
+/* --- Araç Çubuğu Düğmeleri (İkonlar) --- */
+QToolBar QToolButton {
+    background-color: transparent; border-radius: 5px;
+    padding: 6px; margin: 1px;
+}
+QToolBar QToolButton:hover { background-color: #2C2C34; }
+QToolBar QToolButton:pressed { background-color: #444; }
+
+/* --- Sekmeler (Tabs) --- */
+QTabWidget::pane { border-top: 1px solid #444; }
+QTabBar { background-color: #1A1A1D; border: none; }
+QTabBar::tab {
+    background-color: transparent; color: #AAAAAA; padding: 10px 15px;
+    border: none; border-bottom: 3px solid transparent; margin-right: 2px;
+}
+QTabBar::tab:hover { background-color: #2C2C34; }
+QTabBar::tab:selected {
+    background-color: #1A1A1D; color: #FFFFFF;
+    border-bottom: 3px solid #9B59B6; /* MOR VURGU */
+}
+QTabBar::close-button:hover { background-color: #444; }
+
+/* --- Ana Ayırıcı (Splitter) --- */
+QSplitter::handle {
+    background-color: #444; width: 1px; /* İnce */
+}
+QSplitter::handle:hover { background-color: #9B59B6; }
+
+/* --- YENİ: Kripto İkon Çubuğu (#CryptoSidebar) --- */
+QToolBar#CryptoSidebar {
+    background-color: #1A1A1D; /* Arkaplanla aynı */
+    border-right: 1px solid #444; /* İnce ayırıcı */
+    padding: 5px 0;
+}
+QToolBar#CryptoSidebar QToolButton {
+    background-color: transparent;
+    border-radius: 5px;
+    padding: 10px; /* Tıklanabilir büyük ikonlar */
+    margin: 5px 3px;
+}
+QToolBar#CryptoSidebar QToolButton:hover {
+    background-color: #2C2C34;
+}
+/* Aktif kripto uygulamasını gösteren "seçili" durum */
+QToolBar#CryptoSidebar QToolButton:checked {
+    background-color: #9B59B6; /* MOR VURGU */
+}
+
+/* Kenar çubuğundaki web görünümü (eski QListWidget'tan kurtulduk) */
+#SidebarWebView {
+    border: none;
+}
